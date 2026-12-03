@@ -3,3 +3,16 @@ project
 
 # macOS
 .DS_Store
+# Generated build files
+build/
+build-gui/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.app/
+
+# macOS files
+.DS_Store
+
+# VS Code local settings
+.vscode/

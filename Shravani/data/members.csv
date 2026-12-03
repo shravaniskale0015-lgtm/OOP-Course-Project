@@ -1,0 +1,6 @@
+membership_id,name,email,status
+201,Shravani,Sau@example.com,Active
+202,Aditi,inactive@gmail.com,Active
+203,Shivani,shivani@gmail.com,Active
+204,Harsh,harsh@gmail.com,Inactive
+205,abc,abc@gmail.com,Active
