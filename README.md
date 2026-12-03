@@ -6,7 +6,25 @@ A menu-driven retail management application developed using **C++17, Object-Orie
 
 The project automates billing, calculates discounts based on purchase conditions, manages customer memberships, and maintains inventory and transaction records.
 
+# Dynamic Pricing & Discount Rule Engine
+
+Project introduction...
+
+## Application Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Customer Menu
+![Customer Menu](screenshots/customer-menu.png)
+
+### Shop Owner Menu
+![Shop Owner Menu](screenshots/owner-menu.png)
+
 ## Features
+
+## Features
+
 
 **Customer Module**
 - View available products and prices
