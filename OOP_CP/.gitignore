@@ -1,7 +1,0 @@
-.DS_Store
-__MACOSX/
-*.o
-*.exe
-build/
-*.tmp
-build-gui/
